@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.openbot.soniox-voice-adapter</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>__UV__</string>
+    <string>run</string>
+    <string>--script</string>
+    <string>__DIR__/adapter.py</string>
+  </array>
+  <key>WorkingDirectory</key><string>__DIR__</string>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>SONIOX_API_KEY_FILE</key><string>__KEY_FILE__</string>
+    <key>SONIOX_TTS_LANGUAGE</key><string>sl</string>
+    <key>SONIOX_TTS_VOICE</key><string>Maya</string>
+    <key>SONIOX_STT_LANGUAGES</key><string>sl,en</string>
+  </dict>
+  <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><true/>
+  <key>StandardOutPath</key><string>__HOME__/Library/Logs/soniox-voice-adapter.log</string>
+  <key>StandardErrorPath</key><string>__HOME__/Library/Logs/soniox-voice-adapter.log</string>
+</dict>
+</plist>
